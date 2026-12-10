@@ -1,4 +1,4 @@
-# Git Practical 3 - C++ Project Version A
+# Git Practical 3 – C++ Project
 
 ## Project Description
 
